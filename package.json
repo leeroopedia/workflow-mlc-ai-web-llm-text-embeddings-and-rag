@@ -1,0 +1,27 @@
+{
+  "name": "workflow-mlc-ai-web-llm-text-embeddings-and-rag",
+  "version": "1.0.0",
+  "description": "Browser-based text embeddings and RAG using MLC AI WebLLM with WebGPU acceleration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "parcel public/index.html --port 8885",
+    "start:embeddings": "parcel public/embeddings.html --port 8886",
+    "start:similarity": "parcel public/similarity.html --port 8887",
+    "start:rag": "parcel public/rag.html --port 8888",
+    "build": "parcel build public/*.html --dist-dir dist"
+  },
+  "devDependencies": {
+    "buffer": "^5.7.1",
+    "parcel": "^2.8.3",
+    "process": "^0.11.10",
+    "tslib": "^2.3.1",
+    "typescript": "^4.9.5",
+    "url": "^0.11.3"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "^0.2.80",
+    "langchain": "0.2.15"
+  },
+  "license": "Apache-2.0"
+}
